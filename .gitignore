@@ -1,0 +1,14 @@
+# Configuración local (cada desarrollador la crea en su entorno)
+includes/config.php
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Dependencias (si se usara Composer)
+vendor/
+composer.lock
